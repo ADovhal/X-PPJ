@@ -1,0 +1,3 @@
+Wplata: 500.0 PLN
+Wplata: 200.0 PLN
+Nowa transakcja: 300.00 PLN
